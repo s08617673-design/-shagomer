@@ -26,11 +26,11 @@ export const RewardScene: React.FC = () => {
           fontWeight: 800,
           fontSize: 96,
           letterSpacing: "-0.03em",
-          opacity: interpolate(frame, [4, 16], [0, 1], {
+          opacity: interpolate(frame, [3, 11], [0, 1], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
           }),
-          translate: interpolate(frame, [4, 22], ["0px 50px", "0px 0px"], {
+          translate: interpolate(frame, [3, 15], ["0px 50px", "0px 0px"], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
             easing: Easing.bezier(0.16, 1, 0.3, 1),
@@ -49,7 +49,7 @@ export const RewardScene: React.FC = () => {
           fontWeight: 800,
           fontSize: 120,
           color: "#1f8a4c",
-          opacity: interpolate(frame, [14, 24], [0, 1], {
+          opacity: interpolate(frame, [10, 17], [0, 1], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
           }),
@@ -74,13 +74,13 @@ export const RewardScene: React.FC = () => {
           alignItems: "center",
           justifyContent: "center",
           color: "#3a2605",
-          scale: interpolate(frame, [20, 40], [0, 1], {
+          scale: interpolate(frame, [14, 28], [0, 1], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
             easing: Easing.spring({ damping: 11 }),
             output: "perceptual-scale",
           }),
-          rotate: interpolate(frame, [20, 44, 120], ["-25deg", "0deg", "6deg"], {
+          rotate: interpolate(frame, [14, 31, 84], ["-25deg", "0deg", "6deg"], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
             easing: [Easing.bezier(0.16, 1, 0.3, 1), Easing.inOut(Easing.sin)],
@@ -108,11 +108,11 @@ export const RewardScene: React.FC = () => {
           display: "flex",
           alignItems: "center",
           gap: 40,
-          opacity: interpolate(frame, [48, 60], [0, 1], {
+          opacity: interpolate(frame, [34, 42], [0, 1], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
           }),
-          translate: interpolate(frame, [48, 68], ["0px 80px", "0px 0px"], {
+          translate: interpolate(frame, [34, 48], ["0px 80px", "0px 0px"], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
             easing: Easing.bezier(0.16, 1, 0.3, 1),
@@ -166,7 +166,7 @@ export const RewardScene: React.FC = () => {
           fontSize: 46,
           fontWeight: 600,
           color: "#5e6b63",
-          opacity: interpolate(frame, [66, 80], [0, 1], {
+          opacity: interpolate(frame, [46, 56], [0, 1], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
           }),
@@ -175,8 +175,8 @@ export const RewardScene: React.FC = () => {
         Максимум 1 балл в день
       </Interactive.Div>
 
-      <Audio name="Coin pop" src={staticFile("pop.wav")} from={22} volume={0.6} />
-      <Audio name="Card pop" src={staticFile("pop.wav")} from={50} volume={0.35} />
+      <Audio name="Coin pop" src={staticFile("pop.wav")} from={15} volume={0.6} />
+      <Audio name="Card pop" src={staticFile("pop.wav")} from={35} volume={0.35} />
     </AbsoluteFill>
   );
 };

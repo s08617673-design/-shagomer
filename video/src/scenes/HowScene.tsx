@@ -55,7 +55,7 @@ export const HowScene: React.FC = () => {
           fontSize: 88,
           lineHeight: 1.12,
           letterSpacing: "-0.02em",
-          opacity: interpolate(frame, [4, 16], [0, 1], {
+          opacity: interpolate(frame, [3, 11], [0, 1], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
           }),
@@ -80,11 +80,11 @@ export const HowScene: React.FC = () => {
           display: "flex",
           alignItems: "center",
           gap: 40,
-          opacity: interpolate(frame, [22, 34], [0, 1], {
+          opacity: interpolate(frame, [15, 24], [0, 1], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
           }),
-          translate: interpolate(frame, [22, 44], ["200px 0px", "0px 0px"], {
+          translate: interpolate(frame, [15, 31], ["200px 0px", "0px 0px"], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
             easing: Easing.bezier(0.16, 1, 0.3, 1),
@@ -108,11 +108,11 @@ export const HowScene: React.FC = () => {
           display: "flex",
           alignItems: "center",
           gap: 40,
-          opacity: interpolate(frame, [62, 74], [0, 1], {
+          opacity: interpolate(frame, [43, 52], [0, 1], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
           }),
-          translate: interpolate(frame, [62, 84], ["200px 0px", "0px 0px"], {
+          translate: interpolate(frame, [43, 59], ["200px 0px", "0px 0px"], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
             easing: Easing.bezier(0.16, 1, 0.3, 1),
@@ -136,11 +136,11 @@ export const HowScene: React.FC = () => {
           display: "flex",
           alignItems: "center",
           gap: 40,
-          opacity: interpolate(frame, [102, 114], [0, 1], {
+          opacity: interpolate(frame, [71, 80], [0, 1], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
           }),
-          translate: interpolate(frame, [102, 124], ["200px 0px", "0px 0px"], {
+          translate: interpolate(frame, [71, 87], ["200px 0px", "0px 0px"], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
             easing: Easing.bezier(0.16, 1, 0.3, 1),
@@ -150,9 +150,9 @@ export const HowScene: React.FC = () => {
         <Step n="3" title="Получайте деньги" text="Спонсор видит баллы в таблице и платит на карту" />
       </Interactive.Div>
 
-      <Audio name="Pop 1" src={staticFile("pop.wav")} from={24} volume={0.4} />
-      <Audio name="Pop 2" src={staticFile("pop.wav")} from={64} volume={0.4} />
-      <Audio name="Ding 3" src={staticFile("ding.wav")} from={104} volume={0.35} />
+      <Audio name="Pop 1" src={staticFile("pop.wav")} from={17} volume={0.4} />
+      <Audio name="Pop 2" src={staticFile("pop.wav")} from={45} volume={0.4} />
+      <Audio name="Ding 3" src={staticFile("ding.wav")} from={73} volume={0.35} />
     </AbsoluteFill>
   );
 };

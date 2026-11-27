@@ -1,6 +1,6 @@
 # Промо-ролик «Шагомера»
 
-Вертикальное видео 1080×1920, 30 fps, 29,5 с — для Telegram, Stories, Reels.
+Вертикальное видео 1080×1920, 30 fps, 22 с — для Telegram, Stories, Reels.
 Готовый файл: [`shagomer-promo.mp4`](shagomer-promo.mp4).
 
 Сделан на [Remotion](https://www.remotion.dev) (видео из React-кода).

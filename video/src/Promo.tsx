@@ -11,57 +11,57 @@ import { HowScene } from "./scenes/HowScene";
 import { TrustScene } from "./scenes/TrustScene";
 import { CtaScene } from "./scenes/CtaScene";
 
-// 120 + 120 + 210 + 210 + 150 + 150 − 5 × 15 (переходы) = 885 кадров ≈ 29,5 с
+// 96 + 96 + 150 + 150 + 105 + 120 − 5 × 12 (переходы) = 657 кадров ≈ 21,9 с
 export const Promo: React.FC = () => {
   return (
     <AbsoluteFill style={{ backgroundColor: "#0b3a25" }}>
       <TransitionSeries>
-        <TransitionSeries.Sequence name="Hook" durationInFrames={120}>
+        <TransitionSeries.Sequence name="Hook" durationInFrames={96}>
           <HookScene />
         </TransitionSeries.Sequence>
         <TransitionSeries.Transition
           presentation={slide({ direction: "from-bottom" })}
-          timing={springTiming({ config: { damping: 200 }, durationInFrames: 15 })}
+          timing={springTiming({ config: { damping: 200 }, durationInFrames: 12 })}
         />
-        <TransitionSeries.Sequence name="Reward" durationInFrames={120}>
+        <TransitionSeries.Sequence name="Reward" durationInFrames={96}>
           <RewardScene />
         </TransitionSeries.Sequence>
         <TransitionSeries.Transition
           presentation={slide({ direction: "from-right" })}
-          timing={springTiming({ config: { damping: 200 }, durationInFrames: 15 })}
+          timing={springTiming({ config: { damping: 200 }, durationInFrames: 12 })}
         />
-        <TransitionSeries.Sequence name="App" durationInFrames={210}>
+        <TransitionSeries.Sequence name="App" durationInFrames={150}>
           <AppScene />
         </TransitionSeries.Sequence>
         <TransitionSeries.Transition
           presentation={slide({ direction: "from-bottom" })}
-          timing={springTiming({ config: { damping: 200 }, durationInFrames: 15 })}
+          timing={springTiming({ config: { damping: 200 }, durationInFrames: 12 })}
         />
-        <TransitionSeries.Sequence name="How" durationInFrames={210}>
+        <TransitionSeries.Sequence name="How" durationInFrames={150}>
           <HowScene />
         </TransitionSeries.Sequence>
         <TransitionSeries.Transition
           presentation={slide({ direction: "from-right" })}
-          timing={springTiming({ config: { damping: 200 }, durationInFrames: 15 })}
+          timing={springTiming({ config: { damping: 200 }, durationInFrames: 12 })}
         />
-        <TransitionSeries.Sequence name="Trust" durationInFrames={150}>
+        <TransitionSeries.Sequence name="Trust" durationInFrames={105}>
           <TrustScene />
         </TransitionSeries.Sequence>
         <TransitionSeries.Transition
           presentation={fade()}
-          timing={springTiming({ config: { damping: 200 }, durationInFrames: 15 })}
+          timing={springTiming({ config: { damping: 200 }, durationInFrames: 12 })}
         />
-        <TransitionSeries.Sequence name="CTA" durationInFrames={150}>
+        <TransitionSeries.Sequence name="CTA" durationInFrames={120}>
           <CtaScene />
         </TransitionSeries.Sequence>
       </TransitionSeries>
 
       <Audio name="Music" src={staticFile("music.wav")} volume={0.38} />
-      <Audio name="Whoosh 1" src={staticFile("whoosh.wav")} from={100} volume={0.4} />
-      <Audio name="Whoosh 2" src={staticFile("whoosh.wav")} from={205} volume={0.4} />
-      <Audio name="Whoosh 3" src={staticFile("whoosh.wav")} from={400} volume={0.4} />
-      <Audio name="Whoosh 4" src={staticFile("whoosh.wav")} from={595} volume={0.4} />
-      <Audio name="Whoosh 5" src={staticFile("whoosh.wav")} from={730} volume={0.25} />
+      <Audio name="Whoosh 1" src={staticFile("whoosh.wav")} from={82} volume={0.4} />
+      <Audio name="Whoosh 2" src={staticFile("whoosh.wav")} from={166} volume={0.4} />
+      <Audio name="Whoosh 3" src={staticFile("whoosh.wav")} from={304} volume={0.4} />
+      <Audio name="Whoosh 4" src={staticFile("whoosh.wav")} from={442} volume={0.4} />
+      <Audio name="Whoosh 5" src={staticFile("whoosh.wav")} from={535} volume={0.25} />
     </AbsoluteFill>
   );
 };

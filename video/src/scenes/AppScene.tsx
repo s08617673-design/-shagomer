@@ -14,11 +14,11 @@ import { Ring } from "../components/Ring";
 import { body, display, fmt } from "../fonts";
 
 // Кадр, на котором сегодняшние шаги доходят до 10 000
-const HIT = 100;
+const HIT = 70;
 
 /** Экран приложения в базовых единицах 360 px — масштабируется под размер телефона. */
 const AppScreen: React.FC<{ frame: number }> = ({ frame }) => {
-  const steps = interpolate(frame, [18, HIT, 150], [7400, 10000, 10260], {
+  const steps = interpolate(frame, [13, HIT, 105], [7400, 10000, 10260], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: Easing.bezier(0.3, 0, 0.6, 1),
@@ -199,7 +199,7 @@ export const AppScene: React.FC = () => {
           fontSize: 84,
           lineHeight: 1.12,
           letterSpacing: "-0.02em",
-          opacity: interpolate(frame, [0, 14, 96, 102, 182, 192], [0, 1, 1, 0, 0, 1], {
+          opacity: interpolate(frame, [0, 10, 67, 71, 127, 134], [0, 1, 1, 0, 0, 1], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
           }),
@@ -221,12 +221,12 @@ export const AppScene: React.FC = () => {
           backgroundColor: "#0b120e",
           padding: 16,
           boxShadow: "0 50px 120px rgba(0,0,0,0.45), inset 0 0 0 3px #2a3a2e",
-          translate: interpolate(frame, [0, 28], ["0px 1100px", "0px 0px"], {
+          translate: interpolate(frame, [0, 20], ["0px 1100px", "0px 0px"], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
             easing: Easing.spring({ damping: 200 }),
           }),
-          scale: interpolate(frame, [28, 210], [1, 1.035], {
+          scale: interpolate(frame, [20, 147], [1, 1.035], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
             output: "perceptual-scale",
@@ -267,11 +267,11 @@ export const AppScene: React.FC = () => {
           display: "flex",
           alignItems: "center",
           gap: 30,
-          opacity: interpolate(frame, [100, 108, 174, 182], [0, 1, 1, 0], {
+          opacity: interpolate(frame, [70, 76, 122, 127], [0, 1, 1, 0], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
           }),
-          translate: interpolate(frame, [100, 116, 174, 182], ["0px -200px", "0px 0px", "0px 0px", "0px -120px"], {
+          translate: interpolate(frame, [70, 81, 122, 127], ["0px -200px", "0px 0px", "0px 0px", "0px -120px"], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
             easing: [Easing.spring({ damping: 14 }), Easing.linear, Easing.in(Easing.cubic)],
@@ -286,7 +286,7 @@ export const AppScene: React.FC = () => {
         </div>
       </Interactive.Div>
 
-      <Audio name="Notification sound" src={staticFile("notify.wav")} from={100} volume={0.6} />
+      <Audio name="Notification sound" src={staticFile("notify.wav")} from={70} volume={0.6} />
     </AbsoluteFill>
   );
 };

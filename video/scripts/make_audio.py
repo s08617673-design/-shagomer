@@ -14,7 +14,7 @@ import numpy as np
 SR = 44100
 BPM = 120
 BEAT = 60 / BPM
-LENGTH = 29.5  # секунд — совпадает с длительностью ролика (885 кадров при 30 fps)
+LENGTH = 21.9  # секунд — совпадает с длительностью ролика (657 кадров при 30 fps)
 OUT = os.path.join(os.path.dirname(__file__), "..", "public")
 rng = np.random.default_rng(7)
 

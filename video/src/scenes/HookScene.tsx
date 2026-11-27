@@ -16,12 +16,12 @@ import { body, display, fmt } from "../fonts";
 export const HookScene: React.FC = () => {
   const frame = useCurrentFrame();
 
-  const steps = interpolate(frame, [8, 86], [0, 10000], {
+  const steps = interpolate(frame, [6, 60], [0, 10000], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: Easing.bezier(0.33, 0, 0.15, 1),
   });
-  const ringColor = interpolateColors(frame, [84, 92], ["#ffffff", "#ffd27a"]);
+  const ringColor = interpolateColors(frame, [59, 64], ["#ffffff", "#ffd27a"]);
 
   return (
     <AbsoluteFill
@@ -42,7 +42,7 @@ export const HookScene: React.FC = () => {
           height: 1100,
           borderRadius: "50%",
           background: "radial-gradient(circle, rgba(255,210,122,0.28) 0%, rgba(255,210,122,0) 62%)",
-          opacity: interpolate(frame, [84, 100], [0, 1], {
+          opacity: interpolate(frame, [59, 70], [0, 1], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
           }),
@@ -61,11 +61,11 @@ export const HookScene: React.FC = () => {
           lineHeight: 1.12,
           letterSpacing: "-0.02em",
           textAlign: "center",
-          opacity: interpolate(frame, [0, 14], [0, 1], {
+          opacity: interpolate(frame, [0, 10], [0, 1], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
           }),
-          translate: interpolate(frame, [0, 18], ["0px 40px", "0px 0px"], {
+          translate: interpolate(frame, [0, 13], ["0px 40px", "0px 0px"], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
             easing: Easing.bezier(0.16, 1, 0.3, 1),
@@ -81,13 +81,13 @@ export const HookScene: React.FC = () => {
         name="Ring"
         style={{
           marginTop: 60,
-          scale: interpolate(frame, [0, 20, 84, 92, 104], [0.85, 1, 1, 1.07, 1], {
+          scale: interpolate(frame, [0, 14, 59, 64, 73], [0.85, 1, 1, 1.07, 1], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
             easing: Easing.bezier(0.16, 1, 0.3, 1),
             output: "perceptual-scale",
           }),
-          opacity: interpolate(frame, [0, 12], [0, 1], {
+          opacity: interpolate(frame, [0, 8], [0, 1], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
           }),
@@ -126,7 +126,7 @@ export const HookScene: React.FC = () => {
           fontWeight: 800,
           fontSize: 76,
           boxShadow: "0 24px 60px rgba(0,0,0,0.28)",
-          scale: interpolate(frame, [90, 106], [0, 1], {
+          scale: interpolate(frame, [63, 74], [0, 1], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
             easing: Easing.spring({ damping: 12 }),
@@ -137,7 +137,7 @@ export const HookScene: React.FC = () => {
         +1 балл
       </Interactive.Div>
 
-      <Audio name="Ding" src={staticFile("ding.wav")} from={86} volume={0.55} />
+      <Audio name="Ding" src={staticFile("ding.wav")} from={60} volume={0.55} />
     </AbsoluteFill>
   );
 };

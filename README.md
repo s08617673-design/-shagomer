@@ -91,5 +91,5 @@ File → Open → папка `Shagomer` → Build → Build APK(s). Готовы
 
 ## Промо-ролик
 
-Вертикальное видео на 30 секунд для Telegram: [`video/shagomer-promo.mp4`](video/shagomer-promo.mp4).
+Вертикальное видео на 22 секунды для Telegram: [`video/shagomer-promo.mp4`](video/shagomer-promo.mp4).
 Исходники ролика и инструкция по пересборке — в папке [`video/`](video/README.md).

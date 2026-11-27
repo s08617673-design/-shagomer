@@ -47,7 +47,7 @@ export const TrustScene: React.FC = () => {
           fontSize: 88,
           lineHeight: 1.12,
           letterSpacing: "-0.02em",
-          opacity: interpolate(frame, [4, 16], [0, 1], {
+          opacity: interpolate(frame, [3, 11], [0, 1], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
           }),
@@ -69,8 +69,8 @@ export const TrustScene: React.FC = () => {
           fontSize: 54,
           fontWeight: 700,
           lineHeight: 1.2,
-          opacity: interpolate(frame, [18, 28], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
-          translate: interpolate(frame, [18, 36], ["-80px 0px", "0px 0px"], {
+          opacity: interpolate(frame, [13, 20], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
+          translate: interpolate(frame, [13, 25], ["-80px 0px", "0px 0px"], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
             easing: Easing.bezier(0.16, 1, 0.3, 1),
@@ -93,8 +93,8 @@ export const TrustScene: React.FC = () => {
           fontSize: 54,
           fontWeight: 700,
           lineHeight: 1.2,
-          opacity: interpolate(frame, [34, 44], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
-          translate: interpolate(frame, [34, 52], ["-80px 0px", "0px 0px"], {
+          opacity: interpolate(frame, [24, 31], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
+          translate: interpolate(frame, [24, 36], ["-80px 0px", "0px 0px"], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
             easing: Easing.bezier(0.16, 1, 0.3, 1),
@@ -117,8 +117,8 @@ export const TrustScene: React.FC = () => {
           fontSize: 54,
           fontWeight: 700,
           lineHeight: 1.2,
-          opacity: interpolate(frame, [50, 60], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
-          translate: interpolate(frame, [50, 68], ["-80px 0px", "0px 0px"], {
+          opacity: interpolate(frame, [35, 42], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
+          translate: interpolate(frame, [35, 48], ["-80px 0px", "0px 0px"], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
             easing: Easing.bezier(0.16, 1, 0.3, 1),
@@ -141,8 +141,8 @@ export const TrustScene: React.FC = () => {
           fontSize: 54,
           fontWeight: 700,
           lineHeight: 1.2,
-          opacity: interpolate(frame, [66, 76], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
-          translate: interpolate(frame, [66, 84], ["-80px 0px", "0px 0px"], {
+          opacity: interpolate(frame, [46, 53], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
+          translate: interpolate(frame, [46, 59], ["-80px 0px", "0px 0px"], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
             easing: Easing.bezier(0.16, 1, 0.3, 1),
@@ -153,10 +153,10 @@ export const TrustScene: React.FC = () => {
         На русском и узбекском
       </Interactive.Div>
 
-      <Audio name="Tick 1" src={staticFile("pop.wav")} from={19} volume={0.3} />
-      <Audio name="Tick 2" src={staticFile("pop.wav")} from={35} volume={0.3} />
-      <Audio name="Tick 3" src={staticFile("pop.wav")} from={51} volume={0.3} />
-      <Audio name="Tick 4" src={staticFile("pop.wav")} from={67} volume={0.3} />
+      <Audio name="Tick 1" src={staticFile("pop.wav")} from={13} volume={0.3} />
+      <Audio name="Tick 2" src={staticFile("pop.wav")} from={24} volume={0.3} />
+      <Audio name="Tick 3" src={staticFile("pop.wav")} from={36} volume={0.3} />
+      <Audio name="Tick 4" src={staticFile("pop.wav")} from={47} volume={0.3} />
     </AbsoluteFill>
   );
 };
