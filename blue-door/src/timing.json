@@ -1,0 +1,392 @@
+{
+ "scenes": {
+  "s1": {
+   "start": 0.0,
+   "dur": 15
+  },
+  "s2": {
+   "start": 15.0,
+   "dur": 45
+  },
+  "s3": {
+   "start": 60.0,
+   "dur": 45
+  },
+  "s4": {
+   "start": 105.0,
+   "dur": 90
+  },
+  "s5": {
+   "start": 195.0,
+   "dur": 60
+  },
+  "s6": {
+   "start": 255.0,
+   "dur": 65
+  },
+  "s7": {
+   "start": 320.0,
+   "dur": 20
+  }
+ },
+ "lines": {
+  "s1_a": {
+   "scene": "s1",
+   "start": 1.2,
+   "dur": 3.477,
+   "text": "Every night at 3:07, the blue door knocks.",
+   "who": "N"
+  },
+  "s1_b": {
+   "scene": "s1",
+   "start": 7.077,
+   "dur": 2.466,
+   "text": "Tonight, it knocked from the other side.",
+   "who": "N"
+  },
+  "s2_a": {
+   "scene": "s2",
+   "start": 0.8,
+   "dur": 3.989,
+   "text": "This is the Blue Door Caf\u00e9. It only opens at night.",
+   "who": "N"
+  },
+  "s2_b": {
+   "scene": "s2",
+   "start": 5.189,
+   "dur": 3.402,
+   "text": "And this is Noodle, the fox who makes the coffee.",
+   "who": "N"
+  },
+  "s2_c": {
+   "scene": "s2",
+   "start": 9.191,
+   "dur": 5.95,
+   "text": "The blue door in the corner has never led anywhere. Behind it, there is only a brick wall.",
+   "who": "N"
+  },
+  "s2_d": {
+   "scene": "s2",
+   "start": 15.742,
+   "dur": 3.349,
+   "text": "But tonight, Noodle turned the handle. Just a little.",
+   "who": "N"
+  },
+  "s2_e": {
+   "scene": "s2",
+   "start": 21.291,
+   "dur": 4.618,
+   "text": "A paper airplane flew out. Old. Yellow. Folded from a letter.",
+   "who": "N"
+  },
+  "s2_f": {
+   "scene": "s2",
+   "start": 26.509,
+   "dur": 4.8,
+   "text": "On it, an address: the lighthouse at the edge of the Fog Sea. And a date.",
+   "who": "N"
+  },
+  "s2_g": {
+   "scene": "s2",
+   "start": 31.809,
+   "dur": 2.022,
+   "text": "1974.",
+   "who": "N"
+  },
+  "s2_h": {
+   "scene": "s2",
+   "start": 35.431,
+   "dur": 6.464,
+   "text": "Mr. Brooks, the owner, saw the letter. He dropped his cup. And he walked away without a single word.",
+   "who": "N"
+  },
+  "s3_a": {
+   "scene": "s3",
+   "start": 1.2,
+   "dur": 5.355,
+   "text": "Noodle couldn't let it go. So he looked where nobody ever looks: under the counter.",
+   "who": "N"
+  },
+  "s3_b": {
+   "scene": "s3",
+   "start": 7.755,
+   "dur": 4.181,
+   "text": "There, beneath fifty years of dust, was a small brass sign.",
+   "who": "N"
+  },
+  "s3_c": {
+   "scene": "s3",
+   "start": 12.936,
+   "dur": 4.075,
+   "text": "\"The door returns what never reached where it was meant to go.\"",
+   "who": "N"
+  },
+  "s3_d": {
+   "scene": "s3",
+   "start": 18.411,
+   "dur": 4.48,
+   "text": "A letter that never arrived. Still waiting, after all this time.",
+   "who": "N"
+  },
+  "s3_e": {
+   "scene": "s3",
+   "start": 23.891,
+   "dur": 5.312,
+   "text": "Mr. Brooks never goes near that door. Never. So Noodle made a decision.",
+   "who": "N"
+  },
+  "s3_f": {
+   "scene": "s3",
+   "start": 29.903,
+   "dur": 2.511,
+   "text": "\"If it can't be mailed... I'll deliver it myself.\"",
+   "who": "NOODLE"
+  },
+  "s3_g": {
+   "scene": "s3",
+   "start": 33.414,
+   "dur": 3.909,
+   "text": "He tied on his scarf, tucked the letter close, and stepped through.",
+   "who": "N"
+  },
+  "s4_a": {
+   "scene": "s4",
+   "start": 3.0,
+   "dur": 5.547,
+   "text": "On the other side, there was no wall. There was a sea. A quiet, endless sea of fog.",
+   "who": "N"
+  },
+  "s4_b": {
+   "scene": "s4",
+   "start": 10.147,
+   "dur": 4.699,
+   "text": "And waiting at the shore: a teacup. Just big enough for one small fox.",
+   "who": "N"
+  },
+  "s4_c": {
+   "scene": "s4",
+   "start": 17.446,
+   "dur": 6.629,
+   "text": "So Noodle sailed. Past sleeping whales made of cloud. Past lanterns drifting like lost stars.",
+   "who": "N"
+  },
+  "s4_d": {
+   "scene": "s4",
+   "start": 26.075,
+   "dur": 2.342,
+   "text": "For a while, the sea was kind.",
+   "who": "N"
+  },
+  "s4_e": {
+   "scene": "s4",
+   "start": 31.218,
+   "dur": 1.92,
+   "text": "Then the wind changed.",
+   "who": "N"
+  },
+  "s4_f": {
+   "scene": "s4",
+   "start": 36.538,
+   "dur": 7.133,
+   "text": "The waves rose like mountains. The teacup spun. Rain filled it faster than Noodle could bail it out.",
+   "who": "N"
+  },
+  "s4_g": {
+   "scene": "s4",
+   "start": 44.871,
+   "dur": 5.22,
+   "text": "He held the letter high above his head. Whatever happened, it had to stay dry.",
+   "who": "N"
+  },
+  "s4_h": {
+   "scene": "s4",
+   "start": 51.892,
+   "dur": 3.57,
+   "text": "One wave. Then another. Then the biggest of all...",
+   "who": "N"
+  },
+  "s4_i": {
+   "scene": "s4",
+   "start": 61.462,
+   "dur": 1.601,
+   "text": "And then, a light.",
+   "who": "N"
+  },
+  "s4_j": {
+   "scene": "s4",
+   "start": 64.462,
+   "dur": 4.384,
+   "text": "A slow, golden light, sweeping through the dark. The lighthouse.",
+   "who": "N"
+  },
+  "s4_k": {
+   "scene": "s4",
+   "start": 71.046,
+   "dur": 5.12,
+   "text": "Noodle paddled with a teaspoon, until the cup bumped gently against the rocks.",
+   "who": "N"
+  },
+  "s5_a": {
+   "scene": "s5",
+   "start": 3.0,
+   "dur": 3.755,
+   "text": "The keeper opened the door. An old badger named Pebble.",
+   "who": "N"
+  },
+  "s5_b": {
+   "scene": "s5",
+   "start": 7.655,
+   "dur": 4.633,
+   "text": "He looked at the fox. Then at the letter. And his paws began to shake.",
+   "who": "N"
+  },
+  "s5_c": {
+   "scene": "s5",
+   "start": 13.088,
+   "dur": 2.091,
+   "text": "\"I know this handwriting.\"",
+   "who": "PEBBLE"
+  },
+  "s5_d": {
+   "scene": "s5",
+   "start": 17.178,
+   "dur": 6.419,
+   "text": "Fifty years ago, two best friends had a terrible fight. One of them wrote a letter to say sorry.",
+   "who": "N"
+  },
+  "s5_e": {
+   "scene": "s5",
+   "start": 24.397,
+   "dur": 4.937,
+   "text": "That friend was Brooks. He wrote it. He folded it. And he never sent it.",
+   "who": "N"
+  },
+  "s5_f": {
+   "scene": "s5",
+   "start": 31.734,
+   "dur": 6.049,
+   "text": "Pebble read every word. Twice. Then he opened a drawer, and took out a letter of his own.",
+   "who": "N"
+  },
+  "s5_g": {
+   "scene": "s5",
+   "start": 38.983,
+   "dur": 2.007,
+   "text": "Same year. Never sent.",
+   "who": "N"
+  },
+  "s5_h": {
+   "scene": "s5",
+   "start": 42.39,
+   "dur": 2.903,
+   "text": "\"I was waiting for him to write first.\"",
+   "who": "PEBBLE"
+  },
+  "s5_i": {
+   "scene": "s5",
+   "start": 47.693,
+   "dur": 4.029,
+   "text": "Fifty years. Two letters. Each one waiting for the other.",
+   "who": "N"
+  },
+  "s6_a": {
+   "scene": "s6",
+   "start": 2.0,
+   "dur": 3.648,
+   "text": "Noodle carried the answer home, across a calm sea.",
+   "who": "N"
+  },
+  "s6_b": {
+   "scene": "s6",
+   "start": 7.848,
+   "dur": 3.655,
+   "text": "Mr. Brooks was sitting alone in the dark caf\u00e9.",
+   "who": "N"
+  },
+  "s6_c": {
+   "scene": "s6",
+   "start": 12.403,
+   "dur": 4.402,
+   "text": "Noodle didn't say anything. He just put the letter on the counter.",
+   "who": "N"
+  },
+  "s6_d": {
+   "scene": "s6",
+   "start": 18.404,
+   "dur": 4.454,
+   "text": "Brooks read it once. He took off his glasses. And he read it again.",
+   "who": "N"
+  },
+  "s6_e": {
+   "scene": "s6",
+   "start": 24.658,
+   "dur": 4.459,
+   "text": "Then he stood up, and did something he had not done in fifty years.",
+   "who": "N"
+  },
+  "s6_f": {
+   "scene": "s6",
+   "start": 30.317,
+   "dur": 3.549,
+   "text": "He walked to the blue door. And he opened it himself.",
+   "who": "N"
+  },
+  "s6_g": {
+   "scene": "s6",
+   "start": 36.866,
+   "dur": 2.325,
+   "text": "Pebble was standing right there.",
+   "who": "N"
+  },
+  "s6_h": {
+   "scene": "s6",
+   "start": 40.991,
+   "dur": 2.954,
+   "text": "Nobody said sorry. Nobody had to.",
+   "who": "N"
+  },
+  "s6_i": {
+   "scene": "s6",
+   "start": 47.345,
+   "dur": 3.847,
+   "text": "And the fox quietly set down two cups, and left them to it.",
+   "who": "N"
+  },
+  "s6_j": {
+   "scene": "s6",
+   "start": 53.192,
+   "dur": 4.22,
+   "text": "Some letters arrive fifty years late. But they still arrive.",
+   "who": "N"
+  },
+  "s7_a": {
+   "scene": "s7",
+   "start": 1.4,
+   "dur": 2.246,
+   "text": "The next night. 3:07.",
+   "who": "N"
+  },
+  "s7_b": {
+   "scene": "s7",
+   "start": 5.846,
+   "dur": 4.949,
+   "text": "The door knocked again. But this time, something was coming in underneath it.",
+   "who": "N"
+  },
+  "s7_c": {
+   "scene": "s7",
+   "start": 11.696,
+   "dur": 1.914,
+   "text": "Snow. In the middle of summer.",
+   "who": "N"
+  },
+  "s7_d": {
+   "scene": "s7",
+   "start": 14.909,
+   "dur": 2.591,
+   "text": "Some things are bigger than letters...",
+   "who": "N"
+  }
+ },
+ "total": 340.0
+}

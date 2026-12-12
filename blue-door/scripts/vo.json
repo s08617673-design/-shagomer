@@ -1,0 +1,330 @@
+{
+ "voices": {
+  "N": {
+   "voice": "bm_george",
+   "speed": 0.92
+  },
+  "NOODLE": {
+   "voice": "am_puck",
+   "speed": 0.95
+  },
+  "PEBBLE": {
+   "voice": "bm_lewis",
+   "speed": 0.82
+  }
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "dur": 15,
+   "lines": [
+    {
+     "id": "s1_a",
+     "gap": 1.2,
+     "text": "Every night at 3:07, the blue door knocks.",
+     "say": "Every night, at three oh seven, the blue door knocks."
+    },
+    {
+     "id": "s1_b",
+     "gap": 2.4,
+     "text": "Tonight, it knocked from the other side.",
+     "say": "Tonight... it knocked from the other side."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "dur": 45,
+   "lines": [
+    {
+     "id": "s2_a",
+     "gap": 0.8,
+     "text": "This is the Blue Door Café. It only opens at night."
+    },
+    {
+     "id": "s2_b",
+     "gap": 0.4,
+     "text": "And this is Noodle, the fox who makes the coffee."
+    },
+    {
+     "id": "s2_c",
+     "gap": 0.6,
+     "text": "The blue door in the corner has never led anywhere. Behind it, there is only a brick wall."
+    },
+    {
+     "id": "s2_d",
+     "gap": 0.6,
+     "text": "But tonight, Noodle turned the handle. Just a little."
+    },
+    {
+     "id": "s2_e",
+     "gap": 2.2,
+     "text": "A paper airplane flew out. Old. Yellow. Folded from a letter."
+    },
+    {
+     "id": "s2_f",
+     "gap": 0.6,
+     "text": "On it, an address: the lighthouse at the edge of the Fog Sea. And a date."
+    },
+    {
+     "id": "s2_g",
+     "gap": 0.5,
+     "text": "1974.",
+     "say": "Nineteen seventy-four."
+    },
+    {
+     "id": "s2_h",
+     "gap": 1.6,
+     "text": "Mr. Brooks, the owner, saw the letter. He dropped his cup. And he walked away without a single word.",
+     "say": "Mister Brooks, the owner, saw the letter. He dropped his cup. And he walked away, without a single word."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "dur": 45,
+   "lines": [
+    {
+     "id": "s3_a",
+     "gap": 1.2,
+     "text": "Noodle couldn't let it go. So he looked where nobody ever looks: under the counter."
+    },
+    {
+     "id": "s3_b",
+     "gap": 1.2,
+     "text": "There, beneath fifty years of dust, was a small brass sign."
+    },
+    {
+     "id": "s3_c",
+     "gap": 1.0,
+     "text": "\"The door returns what never reached where it was meant to go.\"",
+     "say": "The door returns, what never reached, where it was meant to go."
+    },
+    {
+     "id": "s3_d",
+     "gap": 1.4,
+     "text": "A letter that never arrived. Still waiting, after all this time."
+    },
+    {
+     "id": "s3_e",
+     "gap": 1.0,
+     "text": "Mr. Brooks never goes near that door. Never. So Noodle made a decision.",
+     "say": "Mister Brooks never goes near that door. Never. So Noodle made a decision."
+    },
+    {
+     "id": "s3_f",
+     "gap": 0.7,
+     "who": "NOODLE",
+     "text": "\"If it can't be mailed... I'll deliver it myself.\"",
+     "say": "If it can't be mailed... I'll deliver it myself."
+    },
+    {
+     "id": "s3_g",
+     "gap": 1.0,
+     "text": "He tied on his scarf, tucked the letter close, and stepped through."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "dur": 90,
+   "lines": [
+    {
+     "id": "s4_a",
+     "gap": 3.0,
+     "text": "On the other side, there was no wall. There was a sea. A quiet, endless sea of fog."
+    },
+    {
+     "id": "s4_b",
+     "gap": 1.6,
+     "text": "And waiting at the shore: a teacup. Just big enough for one small fox.",
+     "say": "And waiting at the shore, a teacup. Just big enough for one small fox."
+    },
+    {
+     "id": "s4_c",
+     "gap": 2.6,
+     "text": "So Noodle sailed. Past sleeping whales made of cloud. Past lanterns drifting like lost stars."
+    },
+    {
+     "id": "s4_d",
+     "gap": 2.0,
+     "text": "For a while, the sea was kind."
+    },
+    {
+     "id": "s4_e",
+     "gap": 2.8,
+     "text": "Then the wind changed."
+    },
+    {
+     "id": "s4_f",
+     "gap": 3.4,
+     "text": "The waves rose like mountains. The teacup spun. Rain filled it faster than Noodle could bail it out."
+    },
+    {
+     "id": "s4_g",
+     "gap": 1.2,
+     "text": "He held the letter high above his head. Whatever happened, it had to stay dry."
+    },
+    {
+     "id": "s4_h",
+     "gap": 1.8,
+     "text": "One wave. Then another. Then the biggest of all..."
+    },
+    {
+     "id": "s4_i",
+     "gap": 6.0,
+     "text": "And then, a light."
+    },
+    {
+     "id": "s4_j",
+     "gap": 1.4,
+     "text": "A slow, golden light, sweeping through the dark. The lighthouse."
+    },
+    {
+     "id": "s4_k",
+     "gap": 2.2,
+     "text": "Noodle paddled with a teaspoon, until the cup bumped gently against the rocks."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "dur": 60,
+   "lines": [
+    {
+     "id": "s5_a",
+     "gap": 3.0,
+     "text": "The keeper opened the door. An old badger named Pebble."
+    },
+    {
+     "id": "s5_b",
+     "gap": 0.9,
+     "text": "He looked at the fox. Then at the letter. And his paws began to shake."
+    },
+    {
+     "id": "s5_c",
+     "gap": 0.8,
+     "who": "PEBBLE",
+     "text": "\"I know this handwriting.\"",
+     "say": "I know this handwriting."
+    },
+    {
+     "id": "s5_d",
+     "gap": 2.0,
+     "text": "Fifty years ago, two best friends had a terrible fight. One of them wrote a letter to say sorry."
+    },
+    {
+     "id": "s5_e",
+     "gap": 0.8,
+     "text": "That friend was Brooks. He wrote it. He folded it. And he never sent it."
+    },
+    {
+     "id": "s5_f",
+     "gap": 2.4,
+     "text": "Pebble read every word. Twice. Then he opened a drawer, and took out a letter of his own."
+    },
+    {
+     "id": "s5_g",
+     "gap": 1.2,
+     "text": "Same year. Never sent."
+    },
+    {
+     "id": "s5_h",
+     "gap": 1.4,
+     "who": "PEBBLE",
+     "text": "\"I was waiting for him to write first.\"",
+     "say": "I was waiting for him... to write first."
+    },
+    {
+     "id": "s5_i",
+     "gap": 2.4,
+     "text": "Fifty years. Two letters. Each one waiting for the other."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "dur": 65,
+   "lines": [
+    {
+     "id": "s6_a",
+     "gap": 2.0,
+     "text": "Noodle carried the answer home, across a calm sea."
+    },
+    {
+     "id": "s6_b",
+     "gap": 2.2,
+     "text": "Mr. Brooks was sitting alone in the dark café.",
+     "say": "Mister Brooks was sitting alone, in the dark café."
+    },
+    {
+     "id": "s6_c",
+     "gap": 0.9,
+     "text": "Noodle didn't say anything. He just put the letter on the counter."
+    },
+    {
+     "id": "s6_d",
+     "gap": 1.6,
+     "text": "Brooks read it once. He took off his glasses. And he read it again."
+    },
+    {
+     "id": "s6_e",
+     "gap": 1.8,
+     "text": "Then he stood up, and did something he had not done in fifty years."
+    },
+    {
+     "id": "s6_f",
+     "gap": 1.2,
+     "text": "He walked to the blue door. And he opened it himself."
+    },
+    {
+     "id": "s6_g",
+     "gap": 3.0,
+     "text": "Pebble was standing right there."
+    },
+    {
+     "id": "s6_h",
+     "gap": 1.8,
+     "text": "Nobody said sorry. Nobody had to."
+    },
+    {
+     "id": "s6_i",
+     "gap": 3.4,
+     "text": "And the fox quietly set down two cups, and left them to it."
+    },
+    {
+     "id": "s6_j",
+     "gap": 2.0,
+     "text": "Some letters arrive fifty years late. But they still arrive."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "dur": 20,
+   "lines": [
+    {
+     "id": "s7_a",
+     "gap": 1.4,
+     "text": "The next night. 3:07.",
+     "say": "The next night. Three oh seven."
+    },
+    {
+     "id": "s7_b",
+     "gap": 2.2,
+     "text": "The door knocked again. But this time, something was coming in underneath it."
+    },
+    {
+     "id": "s7_c",
+     "gap": 0.9,
+     "text": "Snow. In the middle of summer."
+    },
+    {
+     "id": "s7_d",
+     "gap": 1.3,
+     "text": "Some things are bigger than letters..."
+    }
+   ]
+  }
+ ]
+}
